@@ -27,6 +27,28 @@ with advance notice in the **Deprecations** section of releases.
 
 .. towncrier release notes start
 
+djapi-todo 0.3.10 (2026-12-18)
+==============================
+
+New features
+------------
+
+-  (`#603 <https://github.com/kevinbowen777/djapi-todo/issues/603>`_): Upgrade Django to 6.1.4
+
+-  (`#603 <https://github.com/kevinbowen777/djapi-todo/issues/603>`_): Add support for Python 3.15
+
+
+Security updated
+----------------
+
+-  (`#600 <https://github.com/kevinbowen777/djapi-todo/issues/600>`_): Rewrite GitHub actions with zizmor remediation
+
+
+Contributor-facing changes
+--------------------------
+
+-  (`#599 <https://github.com/kevinbowen777/djapi-todo/issues/599>`_): Upgrade BitBucket remote repo URL
+
 djapi-todo 0.3.9 (2026-11-06)
 =============================
 

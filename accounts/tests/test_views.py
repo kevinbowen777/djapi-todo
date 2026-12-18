@@ -5,7 +5,7 @@ from django.http import HttpRequest
 from django.test import RequestFactory
 from django.urls import reverse
 
-from ..forms import CustomUserChangeForm  # noqa:F401
+from ..forms import CustomUserChangeForm  # ruff: ignore[unused-import]
 from ..models import CustomUser
 from ..views import UserRedirectView, UserUpdateView
 
